@@ -1,0 +1,14 @@
+[
+    {
+        "title": "task1",
+        "description": "play",
+        "category": "rest",
+        "completed": false
+    },
+    {
+        "title": "test",
+        "description": "playing with bruno",
+        "category": "personal",
+        "completed": false
+    }
+]
