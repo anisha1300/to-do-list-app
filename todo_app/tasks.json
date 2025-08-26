@@ -1,14 +1,14 @@
 [
     {
-        "title": "task1",
-        "description": "play",
-        "category": "rest",
+        "title": "study",
+        "description": "maths",
+        "category": "personal",
         "completed": false
     },
     {
-        "title": "test",
+        "title": "Playing",
         "description": "playing with bruno",
         "category": "personal",
-        "completed": false
+        "completed": true
     }
 ]
